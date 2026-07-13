@@ -1,7 +1,7 @@
 ---
 description: Show recent failed/skipped/blocked step executions for a run, with error message and context
 allowed-tools: Bash(bash:*), Bash(sqlite3:*), Read(*)
-argument-hint: [<run-id>] [--limit N] [--status failed,skipped,blocked] [--test T-04.03]
+argument-hint: "[<run-id>] [--limit N] [--status failed,skipped,blocked] [--test T-04.03]"
 ---
 
 # /e2e-test-specialist:failures

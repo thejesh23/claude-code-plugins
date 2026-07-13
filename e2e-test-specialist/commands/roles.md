@@ -1,7 +1,7 @@
 ---
 description: Manage the roles table — first-class user identities for role-based testing
 allowed-tools: Bash(bash:*), Bash(sqlite3:*), AskUserQuestion, Read(*)
-argument-hint: [list | add | update <role-id> | link-credential <role-id> <cred-id>]
+argument-hint: "[list | add | update <role-id> | link-credential <role-id> <cred-id>]"
 ---
 
 # /e2e-test-specialist:roles

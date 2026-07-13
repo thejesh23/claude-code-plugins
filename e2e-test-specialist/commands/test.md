@@ -1,7 +1,7 @@
 ---
 description: Execute pending steps in the active run, with checkpoint persistence and Playwright MCP integration
 allowed-tools: Bash(bash:*), Bash(sqlite3:*), Bash(ssh:*), Bash(curl:*), Bash(grep:*), Bash(cat:*), Bash(ls:*), Read(*), Write(*), AskUserQuestion, mcp__playwright__*, mcp__plugin_playwright_playwright__*
-argument-hint: [<test-id> | --phase P00,P01 | --tag wireguard,reverb | --resume | --next | --batch N]
+argument-hint: "[<test-id> | --phase P00,P01 | --tag wireguard,reverb | --resume | --next | --batch N]"
 ---
 
 # /e2e-test-specialist:test

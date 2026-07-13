@@ -1,7 +1,7 @@
 ---
 description: Roll up resource_ledger entries for a run — provider, kind, count, estimated cost
 allowed-tools: Bash(bash:*), Bash(sqlite3:*), Read(*)
-argument-hint: [<run-id>] [--all] [--orphans]
+argument-hint: "[<run-id>] [--all] [--orphans]"
 ---
 
 # /e2e-test-specialist:cost

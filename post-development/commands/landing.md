@@ -1,6 +1,6 @@
 ---
 description: Design landing page proposals with hero, features, testimonials, and CTAs tailored to personas
-argument-hint: [create|list|export] [--persona <n>] [--template saas|product|service]
+argument-hint: "[create|list|export] [--persona <n>] [--template saas|product|service]"
 allowed-tools: Bash, Read, Write, Glob, Grep
 ---
 

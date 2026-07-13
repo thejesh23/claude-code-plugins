@@ -1,7 +1,7 @@
 ---
 description: Re-attempt failed step_executions in a run via the ultrathink fix loop (default no fix-attempt cap)
 allowed-tools: Bash(bash:*), Bash(sqlite3:*), Bash(ssh:*), Bash(curl:*), Bash(grep:*), Bash(cat:*), Bash(ls:*), Read(*), Write(*), mcp__playwright__*, mcp__plugin_playwright_playwright__*
-argument-hint: [<run-id>] [--max-fix-attempts N] [--test T-04.03] [--phase P04,P05]
+argument-hint: "[<run-id>] [--max-fix-attempts N] [--test T-04.03] [--phase P04,P05]"
 ---
 
 # /e2e-test-specialist:fix-failures

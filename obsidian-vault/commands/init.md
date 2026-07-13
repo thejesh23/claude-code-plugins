@@ -1,7 +1,7 @@
 ---
 description: Set up vault path config, create folder structure, validate existing vault
 allowed-tools: Bash(bash:*)
-argument-hint: [--check] [--vault <path>]
+argument-hint: "[--check] [--vault <path>]"
 ---
 
 # Initialize Obsidian Vault

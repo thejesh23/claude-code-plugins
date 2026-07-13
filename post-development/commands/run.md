@@ -1,6 +1,6 @@
 ---
 description: Orchestrate launch preparation - SEO, screenshots, personas, ads, articles, and landing pages in dependency order
-argument-hint: [init|run|status|seo|screenshots|personas|ads|articles|landing] [options]
+argument-hint: "[init|run|status|seo|screenshots|personas|ads|articles|landing] [options]"
 allowed-tools: Bash, Read, Write, Glob, Grep, Task
 ---
 

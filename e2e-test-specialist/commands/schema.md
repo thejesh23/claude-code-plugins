@@ -1,7 +1,7 @@
 ---
 description: Print canonical column lists, view definitions, and useful query templates for the plugin's schema
 allowed-tools: Bash(bash:*), Bash(sqlite3:*), Read(*)
-argument-hint: [<table-or-view>] [--all]
+argument-hint: "[<table-or-view>] [--all]"
 ---
 
 # /e2e-test-specialist:schema

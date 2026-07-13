@@ -1,7 +1,7 @@
 ---
 description: Rollup of skipped steps grouped by skip_reason — "record what /authorize to recover N tests"
 allowed-tools: Bash(bash:*), Bash(sqlite3:*), Read(*)
-argument-hint: [<run-id>] [--explain]
+argument-hint: "[<run-id>] [--explain]"
 ---
 
 # /e2e-test-specialist:skipped

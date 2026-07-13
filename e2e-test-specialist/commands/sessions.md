@@ -1,7 +1,7 @@
 ---
 description: List sessions for a run (active run by default) — id, status, heartbeat age, current step
 allowed-tools: Bash(bash:*), Bash(sqlite3:*), Read(*)
-argument-hint: [<run-id>] [--limit N] [--all]
+argument-hint: "[<run-id>] [--limit N] [--all]"
 ---
 
 # /e2e-test-specialist:sessions

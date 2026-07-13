@@ -1,7 +1,7 @@
 ---
 description: View and manage all tags in the vault
 allowed-tools: Bash(bash:*)
-argument-hint: [--stats] [--find <tag>] [--limit <n>]
+argument-hint: "[--stats] [--find <tag>] [--limit <n>]"
 ---
 
 # Manage Tags

@@ -1,7 +1,7 @@
 ---
 description: Plugin health-check — schema version, table integrity, dangling references, stale sessions, backup state
 allowed-tools: Bash(bash:*), Bash(sqlite3:*), Bash(ls:*), Read(*)
-argument-hint: [--fix-stale-sessions] [--verbose]
+argument-hint: "[--fix-stale-sessions] [--verbose]"
 ---
 
 # /e2e-test-specialist:doctor

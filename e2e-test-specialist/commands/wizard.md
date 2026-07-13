@@ -1,7 +1,7 @@
 ---
 description: First-run interactive setup — init, import, seed authorizations, configure hooks, validate
 allowed-tools: Bash(bash:*), Bash(sqlite3:*), Bash(ls:*), Bash(cat:*), Read(*), AskUserQuestion
-argument-hint: [--ledger <path>] [--non-interactive]
+argument-hint: "[--ledger <path>] [--non-interactive]"
 ---
 
 # /e2e-test-specialist:wizard

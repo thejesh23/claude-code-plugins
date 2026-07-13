@@ -1,7 +1,7 @@
 ---
 description: Add, list, and search project-level memories (decisions, gotchas, lessons learned)
 allowed-tools: Bash(bash:*), Bash(sqlite3:*), AskUserQuestion, Read(*)
-argument-hint: [add | list | search <query>] [--kind ...] [--tag ...]
+argument-hint: "[add | list | search <query>] [--kind ...] [--tag ...]"
 ---
 
 # /e2e-test-specialist:memory

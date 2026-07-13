@@ -1,7 +1,7 @@
 ---
 description: Run integrity checks on the database and offer recovery options
 allowed-tools: Bash(bash:*), Bash(sqlite3:*), AskUserQuestion, Read(*)
-argument-hint: [--auto-fix]
+argument-hint: "[--auto-fix]"
 ---
 
 # /e2e-test-specialist:repair

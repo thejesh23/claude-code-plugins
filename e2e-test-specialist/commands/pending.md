@@ -1,7 +1,7 @@
 ---
 description: Show what's left in the active run — pending tests count, next pending test, blocked tests
 allowed-tools: Bash(bash:*), Bash(sqlite3:*), Read(*)
-argument-hint: [<run-id>] [--limit N]
+argument-hint: "[<run-id>] [--limit N]"
 ---
 
 # /e2e-test-specialist:pending

@@ -1,7 +1,7 @@
 ---
 description: Initialize article-writer plugin - creates config folder, schemas, and default settings
 allowed-tools: Bash(bun:*), Skill(author-profile)
-argument-hint: [--check]
+argument-hint: "[--check]"
 ---
 
 # Initialize Article Writer

@@ -1,7 +1,7 @@
 ---
 description: Validate and fix database records against schemas
 allowed-tools: Bash(bun:*)
-argument-hint: [--check | --fix | --interactive]
+argument-hint: "[--check | --fix | --interactive]"
 ---
 
 # Doctor - Database Validation & Repair

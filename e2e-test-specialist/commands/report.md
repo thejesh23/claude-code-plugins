@@ -1,7 +1,7 @@
 ---
 description: Generate a markdown run report — back-compat with the Test Results Log format
 allowed-tools: Bash(bash:*), Bash(sqlite3:*), Bash(python3:*), Read(*), Write(*)
-argument-hint: [<run-id>] [--out path/to/report.md] [--with-evidence]
+argument-hint: "[<run-id>] [--out path/to/report.md] [--with-evidence]"
 ---
 
 # /e2e-test-specialist:report

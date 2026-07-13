@@ -1,7 +1,7 @@
 ---
 description: Manage tags — list tags, list tests with a tag, add/remove tags on tests
 allowed-tools: Bash(bash:*), Bash(sqlite3:*), AskUserQuestion, Read(*)
-argument-hint: [list | tests <tag> | add <test-id> <tag>[,tag...] | remove <test-id> <tag>] [--auto-only]
+argument-hint: "[list | tests <tag> | add <test-id> <tag>[,tag...] | remove <test-id> <tag>] [--auto-only]"
 ---
 
 # /e2e-test-specialist:tag

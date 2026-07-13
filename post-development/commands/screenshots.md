@@ -1,6 +1,6 @@
 ---
 description: Capture app screenshots across viewports (desktop, tablet, mobile) and color modes for marketing materials
-argument-hint: [init|capture|quick|status] [options]
+argument-hint: "[init|capture|quick|status] [options]"
 allowed-tools: Bash, Read, Write, Glob
 ---
 

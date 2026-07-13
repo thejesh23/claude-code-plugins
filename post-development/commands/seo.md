@@ -1,6 +1,6 @@
 ---
 description: Analyze and generate SEO assets - meta tags, keywords, structured data, OG images, and favicons
-argument-hint: [analyze|generate|export] [--page <route>] [--all]
+argument-hint: "[analyze|generate|export] [--page <route>] [--all]"
 allowed-tools: Bash, Read, Write, Glob, Grep
 ---
 

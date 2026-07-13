@@ -1,7 +1,7 @@
 ---
 description: List notes in the vault, optionally filtered by category
 allowed-tools: Bash(bash:*)
-argument-hint: [category] [--sort <updated|created|title>] [--limit <n>] [--stats]
+argument-hint: "[category] [--sort <updated|created|title>] [--limit <n>] [--stats]"
 ---
 
 # List Notes

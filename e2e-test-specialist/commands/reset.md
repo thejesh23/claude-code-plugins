@@ -1,7 +1,7 @@
 ---
 description: Reset for a fresh end-to-end run — execute after-all hooks (teardown), abort active run, optionally clear history, optionally hard-wipe and re-import
 allowed-tools: Bash(bash:*), Bash(sqlite3:*), Bash(rm:*), Bash(ls:*), Bash(cat:*), Read(*), Write(*)
-argument-hint: [--clear-history] [--hard --ledger <path>] [--no-after-all] [--yes]
+argument-hint: "[--clear-history] [--hard --ledger <path>] [--no-after-all] [--yes]"
 ---
 
 # /e2e-test-specialist:reset

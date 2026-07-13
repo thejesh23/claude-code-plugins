@@ -1,7 +1,7 @@
 ---
 description: Export the full DB to a markdown ledger — round-trip with /import
 allowed-tools: Bash(bash:*), Bash(sqlite3:*), Bash(python3:*), Read(*), Write(*)
-argument-hint: [--out path/to/ledger.md] [--include-history] [--no-redact]
+argument-hint: "[--out path/to/ledger.md] [--include-history] [--no-redact]"
 ---
 
 # /e2e-test-specialist:export

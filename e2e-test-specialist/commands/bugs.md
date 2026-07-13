@@ -1,7 +1,7 @@
 ---
 description: List, add, and triage bugs discovered during E2E runs
 allowed-tools: Bash(bash:*), Bash(sqlite3:*), AskUserQuestion, Read(*), Edit(*)
-argument-hint: [list | open | fix <id> | retest <id>] [--severity ...] [--run R-NNN]
+argument-hint: "[list | open | fix <id> | retest <id>] [--severity ...] [--run R-NNN]"
 ---
 
 # /e2e-test-specialist:bugs

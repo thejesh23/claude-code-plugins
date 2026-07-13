@@ -1,7 +1,7 @@
 ---
 description: Manage the sites table — deployed instances of apps on infrastructure
 allowed-tools: Bash(bash:*), Bash(sqlite3:*), AskUserQuestion, Read(*)
-argument-hint: [list | add | update <site-id> | decommission <site-id> | for-app <app-id>]
+argument-hint: "[list | add | update <site-id> | decommission <site-id> | for-app <app-id>]"
 ---
 
 # /e2e-test-specialist:sites
